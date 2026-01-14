@@ -24,7 +24,7 @@ Analize TMDB page, study its API documentation and learn integration from develo
 
 ### Libraries:
   - React
-  - Tailwind - _installed but never used in final result, only tried to get it working_
+  - Tailwind - _installed but never used in final result, only tried to get it working
   - Bootstrap Icons
 
 ## Getting Started
